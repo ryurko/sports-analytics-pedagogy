@@ -1,5 +1,5 @@
 ---
-title: "sports-analytics-pedagogy"
+title: "Sports Analytics Pedagogy"
 ---
 
 This is a Quarto website.
