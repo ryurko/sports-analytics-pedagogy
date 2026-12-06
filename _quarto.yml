@@ -2,13 +2,20 @@ project:
   type: website
 
 website:
-  title: "sports-analytics-pedagogy"
+  title: "Sports Analytics Pedagogy"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
-
+  page-footer:
+    left: "&copy; Copyright 2026, [Ron Yurko](https://www.stat.cmu.edu/~ryurko/), [Amanda Glazer](https://www.amandaglazer.com/), and [Scott Powers](https://saberpowers.com/)"
+    right:
+        - text: "{{< iconify mdi:github >}} Source Code"
+          href: https://github.com/ryurko/sports-analytics-pedagogy
+        - text: "Report an Issue"
+          href: https://github.com/ryurko/sports-analytics-pedagogy/issues/new
+    background: white
+        
 format:
   html:
     theme:
@@ -16,6 +23,8 @@ format:
       - brand
     css: styles.css
     toc: true
+
+
 
 execute:
   freeze: auto

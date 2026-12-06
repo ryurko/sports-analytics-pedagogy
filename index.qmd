@@ -1,5 +1,148 @@
 ---
-title: "Sports Analytics Pedagogy"
+title: "Welcome to the sports analytics course catalog!"
 ---
 
-In addition to our research survey, we ([Ron Yurko](https://www.stat.cmu.edu/~ryurko/) at Carnegie Mellon University, [Amanda Glazer](https://www.amandaglazer.com/) at UT-Austin, and [Scott Power](https://saberpowers.com/) at Rice University) created this website to catalog and highlight the variety of sports analytics courses that are now available across colleges and universities. We will be providing a link to this catalog website in any publication of our research survey findings. If you would like to have your course(s) included in this public-facing website, please [use this form](https://forms.gle/DUtGvjmDLmk7Lsq58) to share your course syllabus and links to relevant materials (e.g., GitHub repository, course website, etc.). 
+Sports analytics courses and degree programs have grown rapidly over the past decade, driven by demand for analytics talent across the sports industry. Despite this growth, sports analytics has received little attention as a pedagogical subject. In Glazer, Powers, & Yurko (paper link to be available soon) we provide an introduction of sports analytics as a pedagogical subject for all college and university instructors. The objectives and contributions of the paper are to:
+
++ Provide an accessible overview of sports analytics as a discipline for educators;
+
++ Characterize the current landscape of sports analytics courses based on the results of a research survey, including common structures, content, and challenges;
+
++ Share recommendations and key principles for designing and teaching such a course; and
+
++ Encourage educators to consider the benefits of teaching sports analytics.
+
+In addition to our research survey, we ([Ron Yurko](https://www.stat.cmu.edu/~ryurko/) at Carnegie Mellon University, [Amanda Glazer](https://www.amandaglazer.com/) at UT-Austin, and [Scott Powers](https://saberpowers.com/) at Rice University) created this website to catalog and highlight the variety of sports analytics courses that are now available across colleges and universities. We will be providing a link to this catalog website in any publication of our research survey findings. If you would like to have your course(s) included in this public-facing website, please [use this form](https://forms.gle/DUtGvjmDLmk7Lsq58) to share your course syllabus and links to relevant materials (e.g., GitHub repository, course website, etc.). 
+
+Explore sports analytics courses taught across institutions. Use the search bar to filter by course, institution, instructor, or level, and click any column header to sort.
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+library(readr)
+library(dplyr)
+library(stringr)
+library(reactable)
+library(htmltools)
+
+# Helper to render clean external links
+make_link <- function(url, label) {
+  if (is.na(url) || str_trim(url) == "") {
+    return(tags$span(style = "color: #6c757d;", "—"))
+  }
+  # Ensure protocol exists just in case future submissions omit https://
+  href <- if_else(str_detect(url, "^https?://"), url, paste0("https://", url))
+  tags$a(
+    href = href,
+    target = "_blank",
+    rel = "noopener noreferrer",
+    label
+  )
+}
+
+# 1. Load CSV and rename long Google Form headers (dropping Timestamp & Email Address)
+courses <- read_csv(
+  "data/course-catalog.csv",
+  show_col_types = FALSE
+) |>
+  transmute(
+    course = str_squish(
+      `What is the title of the sports analytics course? (Please provide the official title, e.g., SDS 375: Sports Analytics)`
+    ),
+    institution = str_squish(`Instructors' Affiliation`),
+    instructor = str_squish(`Instructor's Full Name`),
+    level = str_squish(`What level is the course? (Select all that apply.)`),
+    syllabus = str_trim(`Provide a link to your course syllabus`),
+    materials = str_trim(
+      `Link to to public materials for your course (e.g., course website, GitHub repository, etc.)`
+    )
+  ) |>
+  arrange(institution, course)
+
+# 2. Render interactive table styled after scolando.github.io/data-science-ethics/
+reactable(
+  courses,
+  searchable = TRUE,
+  sortable = TRUE,
+  resizable = TRUE,
+  striped = TRUE,
+  highlight = TRUE,
+  bordered = FALSE,
+  defaultPageSize = 10,
+  showPageSizeOptions = TRUE,
+  pageSizeOptions = c(10, 25, 50),
+  paginationType = "simple",
+  defaultColDef = colDef(
+    vAlign = "center",
+    headerStyle = list(
+      background = "#f8f9fa",
+      fontWeight = "600",
+      borderBottom = "2px solid #dee2e6"
+    )
+  ),
+  columns = list(
+    course = colDef(
+      name = "Course",
+      minWidth = 240,
+      style = list(fontWeight = "500")
+    ),
+    institution = colDef(
+      name = "Institution",
+      minWidth = 190
+    ),
+    instructor = colDef(
+      name = "Instructor(s)",
+      minWidth = 160
+    ),
+    level = colDef(
+      name = "Level",
+      minWidth = 150,
+      cell = function(value) {
+        # Render each comma-separated level as a subtle pill badge
+        levels <- str_trim(str_split(value, ",")[[1]])
+        tags$div(
+          style = "display: flex; flex-wrap: wrap; gap: 4px;",
+          lapply(levels, function(lvl) {
+            bg <- if (lvl == "Graduate") "#e7f1ff" else "#eef2f6"
+            fg <- if (lvl == "Graduate") "#0d47a1" else "#334155"
+            tags$span(
+              style = sprintf(
+                "background: %s; color: %s; padding: 2px 8px; border-radius: 12px; font-size: 0.82em; font-weight: 500;",
+                bg,
+                fg
+              ),
+              lvl
+            )
+          })
+        )
+      }
+    ),
+    syllabus = colDef(
+      name = "Syllabus",
+      minWidth = 110,
+      sortable = FALSE,
+      cell = function(value) make_link(value, "Syllabus")
+    ),
+    materials = colDef(
+      name = "Public Materials",
+      minWidth = 140,
+      sortable = FALSE,
+      cell = function(value) make_link(value, "Course Site / Repo")
+    )
+  ),
+  theme = reactableTheme(
+    searchInputStyle = list(
+      width = "100%",
+      marginBottom = "12px",
+      padding = "8px 12px"
+    )
+  )
+)
+```
+
+
+
+
+*This website was heavily inspired by the [Data Science Ethics course syllabi](https://scolando.github.io/data-science-ethics/) website maintained by [Sara Colando](https://scolando.github.io/) and [Jo Hardin](https://hardin47.netlify.app/).*
