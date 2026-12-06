@@ -2,6 +2,4 @@
 title: "Sports Analytics Pedagogy"
 ---
 
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+In addition to our research survey, we ([Ron Yurko](https://www.stat.cmu.edu/~ryurko/) at Carnegie Mellon University, [Amanda Glazer](https://www.amandaglazer.com/) at UT-Austin, and [Scott Power](https://saberpowers.com/) at Rice University) created this website to catalog and highlight the variety of sports analytics courses that are now available across colleges and universities. We will be providing a link to this catalog website in any publication of our research survey findings. If you would like to have your course(s) included in this public-facing website, please [use this form](https://forms.gle/DUtGvjmDLmk7Lsq58) to share your course syllabus and links to relevant materials (e.g., GitHub repository, course website, etc.). 
