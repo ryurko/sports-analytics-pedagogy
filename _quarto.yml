@@ -7,6 +7,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - books.qmd
+      - data.qmd
   page-footer:
     left: "&copy; Copyright 2026, [Ron Yurko](https://www.stat.cmu.edu/~ryurko/), [Amanda Glazer](https://www.amandaglazer.com/), and [Scott Powers](https://saberpowers.com/)"
     right:
@@ -16,6 +18,8 @@ website:
           href: https://github.com/ryurko/sports-analytics-pedagogy/issues/new
     background: white
         
+bibliography: references.bib
+
 format:
   html:
     theme:

@@ -1,0 +1,26 @@
+---
+title: "Data"
+---
+
+@tbl-r-packages provides our recommended `R` packages for downloading publicly available data from different sports that we have used in classes and research. We also encourage educators to explore:
+
++ [CRAN Task View on Sports Analytics](https://cran.r-project.org/web/views/SportsAnalytics.html) [@baumer2026cran]
+
++ ["SportsDataverse" initiative](https://www.sportsdataverse.org/) with a variety of packages in both `R` and `python` [@sportsdataverse]
+
++ [SCORE Network Data Repository](https://data.scorenetwork.org/).
+
+| Sport | R Package(s) | Leagues Covered |
+|:---:|:---|:---|
+| Baseball | [sabRmetrics](https://saberpowers.com/sabRmetrics/) | MLB |
+| Basketball | [hoopR](https://hoopr.sportsdataverse.org/), [wehoop](https://wehoop.sportsdataverse.org/) | NBA, WNBA, NCAA |
+| Football | [nflfastR](https://nflfastr.com/), [cfbfastR](https://cfbfastr.sportsdataverse.org/) | NFL, NCAA |
+| Golf | [golffastr](https://golfastr.com/) | PGA, LIV, LPGA, more |
+| Hockey | [nhlscraper](https://rentosaijo.github.io/nhlscraper/), [fastRhockey](https://fastrhockey.sportsdataverse.org/) | NHL, PWHL |
+| Motorsport | [f1dataR](https://scasanova.github.io/f1dataR/) | Formula 1 |
+| Soccer | [itscalledsoccer](https://american-soccer-analysis.github.io/itscalledsoccer-r/) | MLS, NWSL |
+| Volleyball | [rvolleydata](https://awosoga.github.io/rvolleydata/), [ncaavolleyballr](https://jeffreyrstevens.github.io/ncaavolleyballr/) | MLV, LOVB, NCAA |
+| Cricket | [cricketdata](https://pkg.robjhyndman.com/cricketdata/) | World Cup, IPL, more |
+| Softball | [softballR](https://github.com/sportsdataverse/softballR) | NCAA |
+
+: Recommended `R` packages for downloading present-day, publicly available sports data. {#tbl-r-packages}

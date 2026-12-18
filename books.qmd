@@ -1,0 +1,13 @@
+---
+title: "Books"
+---
+
+Existing textbooks generally fall into one of three categories:
+
++ sport-specific treatments: @zuccolotto2020basketball, @eager2023football, @albert2024analyzing, @beggs2024soccer
+
++ books organized by sport that introduce statistical methods in the context of a specific sport: @winston2022mathletics, @elmore2024sports
+
++ books that teach general statistical methods using sports data as illustration: @severini2020analytic
+
+@albert2017handbook is also a useful resource but is nearly a decade old and is not constructed as a textbook for classes, but rather a collection of relevant sports analytics research vignettes. To help fill this gap, all three authors (Glazer, Powers, and Yurko) are actively working on their own textbooks spanning undergraduate to graduate level sports analytics courses.
