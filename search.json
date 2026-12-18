@@ -1,16 +1,23 @@
 [
   {
+    "objectID": "books.html",
+    "href": "books.html",
+    "title": "Books",
+    "section": "",
+    "text": "Existing textbooks generally fall into one of three categories:\n\nsport-specific treatments: Zuccolotto and Manisera (2020), Eager and Erickson (2023), Albert et al. (2024), Beggs (2024)\nbooks organized by sport that introduce statistical methods in the context of a specific sport: Winston et al. (2022), Elmore and Urbaczewski (2024)\nbooks that teach general statistical methods using sports data as illustration: Severini (2020)\n\nAlbert et al. (2017) is also a useful resource but is nearly a decade old and is not constructed as a textbook for classes, but rather a collection of relevant sports analytics research vignettes. To help fill this gap, all three authors (Glazer, Powers, and Yurko) are actively working on their own textbooks spanning undergraduate to graduate level sports analytics courses.\n\n\n\n\nReferences\n\nAlbert, Jim, Benjamin S Baumer, and Max Marchi. 2024. Analyzing Baseball Data with r. Chapman; Hall/CRC.\n\n\nAlbert, Jim, Mark E Glickman, Tim B Swartz, and Ruud H Koning. 2017. Handbook of Statistical Methods and Analyses in Sports. Crc Press.\n\n\nBeggs, Clive. 2024. Soccer Analytics: An Introduction Using r. CRC Press.\n\n\nEager, Eric A, and Richard A Erickson. 2023. Football Analytics with Python & r: Learning Data Science Through the Lens of Sports. \" O’Reilly Media, Inc.\"\n\n\nElmore, Ryan, and Andrew Urbaczewski. 2024. Introduction to Sports Analytics Using r. 1.0. Prospect Press.\n\n\nSeverini, Thomas A. 2020. Analytic Methods in Sports: Using Mathematics and Statistics to Understand Data from Baseball, Football, Basketball, and Other Sports. Chapman; Hall/CRC.\n\n\nWinston, Wayne L, Scott Nestler, and Konstantinos Pelechrinis. 2022. Mathletics: How Gamblers, Managers, and Fans Use Mathematics in Sports. Princeton University Press.\n\n\nZuccolotto, Paola, and Marica Manisera. 2020. Basketball Data Science: With Applications in r. CRC Press."
+  },
+  {
+    "objectID": "data.html",
+    "href": "data.html",
+    "title": "Data",
+    "section": "",
+    "text": "Table 1 provides our recommended R packages for downloading publicly available data from different sports that we have used in classes and research. We also encourage educators to explore:\n\nCRAN Task View on Sports Analytics (Baumer et al. 2026)\n“SportsDataverse” initiative with a variety of packages in both R and python (Gilani 2026)\nSCORE Network Data Repository.\n\n\n\n\nTable 1: Recommended R packages for downloading present-day, publicly available sports data.\n\n\n\n\n\nSport\nR Package(s)\nLeagues Covered\n\n\n\n\nBaseball\nsabRmetrics\nMLB\n\n\nBasketball\nhoopR, wehoop\nNBA, WNBA, NCAA\n\n\nFootball\nnflfastR, cfbfastR\nNFL, NCAA\n\n\nGolf\ngolffastr\nPGA, LIV, LPGA, more\n\n\nHockey\nnhlscraper, fastRhockey\nNHL, PWHL\n\n\nMotorsport\nf1dataR\nFormula 1\n\n\nSoccer\nitscalledsoccer\nMLS, NWSL\n\n\nVolleyball\nrvolleydata, ncaavolleyballr\nMLV, LOVB, NCAA\n\n\nCricket\ncricketdata\nWorld Cup, IPL, more\n\n\nSoftball\nsoftballR\nNCAA\n\n\n\n\n\n\n\n\n\n\nReferences\n\nBaumer, Benjamin S, Quang Nguyen, and Gregory J Matthews. 2026. CRAN Task View: Sports Analytics.\n\n\nGilani, Saiem. 2026. Sportsdataverse: The Set of r Packages for Sports Data. https://r.sportsdataverse.org."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Welcome to the sports analytics course catalog!",
     "section": "",
     "text": "Sports analytics courses and degree programs have grown rapidly over the past decade, driven by demand for analytics talent across the sports industry. Despite this growth, sports analytics has received little attention as a pedagogical subject. In Glazer, Powers, & Yurko (paper link to be available soon) we provide an introduction of sports analytics as a pedagogical subject for all college and university instructors. The objectives and contributions of the paper are to:\n\nProvide an accessible overview of sports analytics as a discipline for educators;\nCharacterize the current landscape of sports analytics courses based on the results of a research survey, including common structures, content, and challenges;\nShare recommendations and key principles for designing and teaching such a course; and\nEncourage educators to consider the benefits of teaching sports analytics.\n\nIn addition to our research survey, we (Ron Yurko at Carnegie Mellon University, Amanda Glazer at UT-Austin, and Scott Powers at Rice University) created this website to catalog and highlight the variety of sports analytics courses that are now available across colleges and universities. We will be providing a link to this catalog website in any publication of our research survey findings. If you would like to have your course(s) included in this public-facing website, please use this form to share your course syllabus and links to relevant materials (e.g., GitHub repository, course website, etc.).\nExplore sports analytics courses taught across institutions. Use the search bar to filter by course, institution, instructor, or level, and click any column header to sort.\n\n\n\n\n\n\nThis website was heavily inspired by the Data Science Ethics course syllabi website maintained by Sara Colando and Jo Hardin."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
   }
 ]

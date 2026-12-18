@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>About – Sports Analytics Pedagogy</title>
+<title>Data – Sports Analytics Pedagogy</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -46,7 +65,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7a78582f190f772884f2298f5a9e6b5b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-98b8f00088dcec048f52564cd2602b78.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/iconify-3.0.0/iconify-icon.min.js"></script>
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
@@ -100,6 +119,14 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./books.html"> 
+<span class="menu-text">Books</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./data.html" aria-current="page"> 
+<span class="menu-text">Data</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -120,7 +147,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">About</h1>
+<h1 class="title">Data</h1>
 </div>
 
 
@@ -137,11 +164,94 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>About this site</p>
+<p><a href="#tbl-r-packages" class="quarto-xref">Table&nbsp;1</a> provides our recommended <code>R</code> packages for downloading publicly available data from different sports that we have used in classes and research. We also encourage educators to explore:</p>
+<ul>
+<li><p><a href="https://cran.r-project.org/web/views/SportsAnalytics.html">CRAN Task View on Sports Analytics</a> <span class="citation" data-cites="baumer2026cran">(<a href="#ref-baumer2026cran" role="doc-biblioref">Baumer et al. 2026</a>)</span></p></li>
+<li><p><a href="https://www.sportsdataverse.org/">“SportsDataverse” initiative</a> with a variety of packages in both <code>R</code> and <code>python</code> <span class="citation" data-cites="sportsdataverse">(<a href="#ref-sportsdataverse" role="doc-biblioref">Gilani 2026</a>)</span></p></li>
+<li><p><a href="https://data.scorenetwork.org/">SCORE Network Data Repository</a>.</p></li>
+</ul>
+<div id="tbl-r-packages" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-r-packages-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Recommended <code>R</code> packages for downloading present-day, publicly available sports data.
+</figcaption>
+<div aria-describedby="tbl-r-packages-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Sport</th>
+<th style="text-align: left;">R Package(s)</th>
+<th style="text-align: left;">Leagues Covered</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">Baseball</td>
+<td style="text-align: left;"><a href="https://saberpowers.com/sabRmetrics/">sabRmetrics</a></td>
+<td style="text-align: left;">MLB</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Basketball</td>
+<td style="text-align: left;"><a href="https://hoopr.sportsdataverse.org/">hoopR</a>, <a href="https://wehoop.sportsdataverse.org/">wehoop</a></td>
+<td style="text-align: left;">NBA, WNBA, NCAA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Football</td>
+<td style="text-align: left;"><a href="https://nflfastr.com/">nflfastR</a>, <a href="https://cfbfastr.sportsdataverse.org/">cfbfastR</a></td>
+<td style="text-align: left;">NFL, NCAA</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Golf</td>
+<td style="text-align: left;"><a href="https://golfastr.com/">golffastr</a></td>
+<td style="text-align: left;">PGA, LIV, LPGA, more</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Hockey</td>
+<td style="text-align: left;"><a href="https://rentosaijo.github.io/nhlscraper/">nhlscraper</a>, <a href="https://fastrhockey.sportsdataverse.org/">fastRhockey</a></td>
+<td style="text-align: left;">NHL, PWHL</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Motorsport</td>
+<td style="text-align: left;"><a href="https://scasanova.github.io/f1dataR/">f1dataR</a></td>
+<td style="text-align: left;">Formula 1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Soccer</td>
+<td style="text-align: left;"><a href="https://american-soccer-analysis.github.io/itscalledsoccer-r/">itscalledsoccer</a></td>
+<td style="text-align: left;">MLS, NWSL</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Volleyball</td>
+<td style="text-align: left;"><a href="https://awosoga.github.io/rvolleydata/">rvolleydata</a>, <a href="https://jeffreyrstevens.github.io/ncaavolleyballr/">ncaavolleyballr</a></td>
+<td style="text-align: left;">MLV, LOVB, NCAA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Cricket</td>
+<td style="text-align: left;"><a href="https://pkg.robjhyndman.com/cricketdata/">cricketdata</a></td>
+<td style="text-align: left;">World Cup, IPL, more</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Softball</td>
+<td style="text-align: left;"><a href="https://github.com/sportsdataverse/softballR">softballR</a></td>
+<td style="text-align: left;">NCAA</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
 
 
 
-</main> <!-- /main -->
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-baumer2026cran" class="csl-entry" role="listitem">
+Baumer, Benjamin S, Quang Nguyen, and Gregory J Matthews. 2026. <em>CRAN Task View: Sports Analytics</em>.
+</div>
+<div id="ref-sportsdataverse" class="csl-entry" role="listitem">
+Gilani, Saiem. 2026. <em>Sportsdataverse: The Set of r Packages for Sports Data.</em> <a href="https://r.sportsdataverse.org">https://r.sportsdataverse.org</a>.
+</div>
+</div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ryurko.github.io/sports-analytics-pedagogy/index.html</loc>
-    <lastmod>2026-12-06T19:38:32.877Z</lastmod>
+    <loc>https://ryurko.github.io/sports-analytics-pedagogy/books.html</loc>
+    <lastmod>2026-12-18T23:08:18.836Z</lastmod>
   </url>
   <url>
-    <loc>https://ryurko.github.io/sports-analytics-pedagogy/about.html</loc>
-    <lastmod>2026-12-06T19:38:32.877Z</lastmod>
+    <loc>https://ryurko.github.io/sports-analytics-pedagogy/data.html</loc>
+    <lastmod>2026-12-18T23:08:18.836Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ryurko.github.io/sports-analytics-pedagogy/index.html</loc>
+    <lastmod>2026-12-18T23:08:18.836Z</lastmod>
   </url>
 </urlset>
