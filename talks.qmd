@@ -1,0 +1,27 @@
+---
+title: "Recordings"
+page-layout: full
+toc: false
+---
+
+Here is a collection of relevant talks, panels, and presentations on sports analytics pedagogy:
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### Building the Academic Playbook for Sports Analytics Education
+*MIT Sloan Sports Analytics Conference • March 2026*
+
+{{< video https://www.youtube.com/watch?v=aoOvdliAEuU >}}
+
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Teaching Bayesian Statistics in Modern Sports Analytics
+*Section on Bayesian Education Research and Practice (BERaP) • May 2026*
+
+Recording is [available from BERaP](https://berap-isba.github.io/events.html), with [slides accessible here](https://docs.google.com/presentation/d/1EnnpevqNiICJQg00E44w5HcoMFcoKB1fpxtGj4KjRqQ/edit?usp=sharing).
+
+:::
+
+:::

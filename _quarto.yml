@@ -9,6 +9,7 @@ website:
         text: Home
       - books.qmd
       - data.qmd
+      - talks.qmd
   page-footer:
     left: "&copy; Copyright 2026, [Ron Yurko](https://www.stat.cmu.edu/~ryurko/), [Amanda Glazer](https://www.amandaglazer.com/), and [Scott Powers](https://saberpowers.com/)"
     right:
