@@ -14,6 +14,13 @@
     "text": "Table 1 provides our recommended R packages for downloading publicly available data from different sports that we have used in classes and research. We also encourage educators to explore:\n\nCRAN Task View on Sports Analytics (Baumer et al. 2026)\n“SportsDataverse” initiative with a variety of packages in both R and python (Gilani 2026)\nSCORE Network Data Repository.\n\n\n\n\nTable 1: Recommended R packages for downloading present-day, publicly available sports data.\n\n\n\n\n\nSport\nR Package(s)\nLeagues Covered\n\n\n\n\nBaseball\nsabRmetrics\nMLB\n\n\nBasketball\nhoopR, wehoop\nNBA, WNBA, NCAA\n\n\nFootball\nnflfastR, cfbfastR\nNFL, NCAA\n\n\nGolf\ngolffastr\nPGA, LIV, LPGA, more\n\n\nHockey\nnhlscraper, fastRhockey\nNHL, PWHL\n\n\nMotorsport\nf1dataR\nFormula 1\n\n\nSoccer\nitscalledsoccer\nMLS, NWSL\n\n\nVolleyball\nrvolleydata, ncaavolleyballr\nMLV, LOVB, NCAA\n\n\nCricket\ncricketdata\nWorld Cup, IPL, more\n\n\nSoftball\nsoftballR\nNCAA\n\n\n\n\n\n\n\n\n\n\nReferences\n\nBaumer, Benjamin S, Quang Nguyen, and Gregory J Matthews. 2026. CRAN Task View: Sports Analytics.\n\n\nGilani, Saiem. 2026. Sportsdataverse: The Set of r Packages for Sports Data. https://r.sportsdataverse.org."
   },
   {
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Recordings",
+    "section": "",
+    "text": "Here is a collection of relevant talks, panels, and presentations on sports analytics pedagogy:\n\n\nBuilding the Academic Playbook for Sports Analytics Education\nMIT Sloan Sports Analytics Conference • March 2026\n\n\n\nTeaching Bayesian Statistics in Modern Sports Analytics\nSection on Bayesian Education Research and Practice (BERaP) • May 2026\nRecording is available from BERaP, with slides accessible here."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Welcome to the sports analytics course catalog!",
